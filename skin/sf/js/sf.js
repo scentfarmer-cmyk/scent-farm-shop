@@ -121,9 +121,13 @@
 
   /* ---------- price layout: Cafe24 prints "title : value" rows; show strike + rate + price ---------- */
   function initPrices(root) {
-    $all('.sf-card__spec:not(.is-read)', root).forEach(function (ul) {
+    // Cafe24 may print one spec <ul> per row instead of one <li> per row, so read every list in the card together
+    $all('.sf-card', root).forEach(function (card) {
+      var uls = $all('.sf-card__spec:not(.is-read)', card);
+      if (!uls.length) return;
+      var ul = uls[0];
       var orig = 0, sale = 0, best = 0, summary = '';
-      $all('li', ul).forEach(function (li) {
+      uls.forEach(function (list) { $all('li', list).forEach(function (li) {
         var t = li.querySelector('.title');
         var title = (t ? t.textContent : '').replace(/[:\s]/g, '');
         var full = li.textContent.replace(/\s+/g, ' ');
@@ -132,7 +136,7 @@
         else if (/할인|최적/.test(title)) best = best || toNum(value);
         else if (/판매가/.test(title)) sale = toNum(value);
         else if (/요약/.test(title)) summary = value.replace(/^[\s:]+/, '').trim();
-      });
+      }); });
       if (!sale && !best) return; // nothing to rebuild (sold out text, member-only price, etc.)
       var now = best || sale;
       var was = orig > now ? orig : (best && sale > best ? sale : 0);
@@ -148,7 +152,7 @@
       if (summary) html += '<span class="sf-price__note">' + summary.replace(/</g, '&lt;') + '</span>';
       box.innerHTML = html;
       ul.parentNode.insertBefore(box, ul);
-      ul.classList.add('is-read');
+      uls.forEach(function (list) { list.classList.add('is-read'); });
     });
   }
 

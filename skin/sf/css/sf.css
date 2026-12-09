@@ -244,6 +244,8 @@
 .sf-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 44px 16px; margin: 0; padding: 0; list-style: none; }
 .sf-grid--5 { grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 40px 14px; }
 .sf-grid--3 { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 28px; }
+/* Cafe24 may repeat the whole module per product; flatten module + list so every card is a grid item either way */
+.sf-grid > div, .sf-grid .sf-list { display: contents; }
 
 .sf-card { position: relative; display: flex; flex-direction: column; gap: 4px; min-width: 0; }
 .sf-card__img {
@@ -425,7 +427,7 @@
   .sf-grid, .sf-grid--5 { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 28px 10px; }
   .sf-grid--3 { grid-template-columns: none; grid-auto-flow: column; grid-auto-columns: 78%; gap: 12px; overflow-x: auto; scroll-snap-type: x mandatory; scroll-padding-inline: var(--sf-gutter); scrollbar-width: none; margin: 0 calc(var(--sf-gutter) * -1); padding: 0 var(--sf-gutter); }
   .sf-grid--3::-webkit-scrollbar { display: none; }
-  .sf-grid--3 > li { scroll-snap-align: start; }
+  .sf-grid--3 li.sf-card { scroll-snap-align: start; }
   .sf-grid--3 .sf-card__name { font-size: 16px; }
   .sf-card__img { margin-bottom: 8px; border-radius: 10px; }
   .sf-card__name { font-size: 13px; min-height: 38px; }
