@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="anonymous"/>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&amp;display=swap"/>
+<!--@css(/sf/css/sf.css)-->
+</head>
+<!--
+  [계절 바꾸기] 크리스마스 기간에는 아래 body 태그에 sf-season-xmas 를 넣고, 끝나면 지우세요.
+    평소:       <body class="sf-page">
+    크리스마스: <body class="sf-page sf-season-xmas">
+-->
+<body class="sf-page sf-season-xmas">
+
+<!-- 스크롤하면 위에 붙는 작은 메뉴 -->
+<div class="sf-sticky" aria-hidden="true">
+  <div class="sf-wrap sf-sticky__in">
+    <a class="sf-logo" href="/" tabindex="-1"><span class="sf-logo__mark" role="img" aria-label="SCENT FARM 홈"></span></a>
+    <nav class="sf-sticky__nav" aria-label="스토어 메뉴 (요약)">
+      <ul>
+        <li><a href="/#sf-best" tabindex="-1">베스트</a></li>
+        <li><a href="/product/list.html?cate_no=46" tabindex="-1">크리스마스</a></li>
+        <li><a href="/product/list.html?cate_no=24" tabindex="-1">캠핑</a></li>
+        <li><a href="/product/list.html?cate_no=26" tabindex="-1">피크닉</a></li>
+        <li><a href="/product/list.html?cate_no=25" tabindex="-1">인테리어</a></li>
+        <li><a href="/product/list.html?cate_no=23" tabindex="-1">전체상품</a></li>
+      </ul>
+    </nav>
+    <a class="sf-sticky__cart" href="/order/basket.html" tabindex="-1">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8h14l-1.2 11.1a1 1 0 0 1-1 .9H7.2a1 1 0 0 1-1-.9z"/><path d="M9 8V6.5a3 3 0 0 1 6 0V8"/></svg>
+      <span class="sf-sticky__cart-text">장바구니</span><span module="Layout_orderBasketcount"><span class="sf-count">{$basket_count}</span></span>
+    </a>
+  </div>
+</div>
+
+<header class="sf-header">
+  <div class="sf-topbar">
+    <div class="sf-wrap sf-topbar__in">
+      <span class="sf-topbar__name">SCENT FARM OFFICIAL STORE</span>
+      <ul class="sf-topbar__links">
+        <li module="Layout_stateLogoff"><a href="/member/login.html">로그인</a></li>
+        <li module="Layout_stateLogoff"><a href="/member/join.html">회원가입 <span class="sf-topbar__point sf-topbar__hide-m">+1,000P</span></a></li>
+        <li module="Layout_stateLogon"><a href="/exec/front/Member/logout/">로그아웃</a></li>
+        <li class="sf-topbar__hide-m"><a href="/myshop/index.html">마이페이지</a></li>
+        <li><a href="/order/basket.html">장바구니<span module="Layout_orderBasketcount"><span class="sf-count">{$basket_count}</span></span></a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="sf-wrap sf-mast">
+    <div class="sf-mast__left">
+      <!-- [카카오톡 채널] pf.kakao.com/ 뒤에 센트팜 채널 주소(예: _AbCdE)를 붙여 주세요. 세 군데 모두 같은 주소입니다. -->
+      <a class="sf-pill" href="https://pf.kakao.com/" target="_blank" rel="noopener" aria-label="카카오톡 채널 추가 (새 창)">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M12 4C7 4 3 7.1 3 11c0 2.5 1.7 4.7 4.2 5.9L6.5 20l3.6-2.3c.6.1 1.2.1 1.9.1 5 0 9-3.1 9-7S17 4 12 4z"/></svg>
+        <span>카카오톡 채널 추가</span>
+      </a>
+      <a class="sf-pill sf-pill--join" href="/member/join.html"><span>회원가입</span></a>
+    </div>
+    <a class="sf-logo" href="/"><span class="sf-logo__mark" role="img" aria-label="SCENT FARM 센트팜 홈"></span></a>
+    <form class="sf-search" role="search" action="/product/search.html" method="get">
+      <label class="sf-sr" for="sf-q">상품 검색</label>
+      <input id="sf-q" name="keyword" type="search" placeholder="검색어를 입력해주세요" autocomplete="off"/>
+      <button type="submit" aria-label="검색"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg></button>
+    </form>
+  </div>
+  <nav class="sf-wrap sf-nav" aria-label="스토어 메뉴">
+    <!-- [메뉴] 계절 카테고리는 class="is-season" 으로 강조됩니다. 계절이 바뀌면 이 줄의 이름과 cate_no 만 바꾸세요. -->
+    <ul class="sf-nav__list">
+      <li><a href="/#sf-best">베스트</a></li>
+      <li class="is-season"><a href="/product/list.html?cate_no=46">크리스마스</a></li>
+      <li><a href="/product/list.html?cate_no=24">캠핑</a></li>
+      <li><a href="/product/list.html?cate_no=26">피크닉</a></li>
+      <li><a href="/product/list.html?cate_no=25">인테리어</a></li>
+      <li><a href="/product/list.html?cate_no=23">전체상품</a></li>
+      <li><a href="/myshop/regular_delivery.html">정기배송</a></li>
+      <li><a href="/board/공지사항/1/">공지사항</a></li>
+    </ul>
+  </nav>
+</header>
+
+<!--@contents-->
+
+<footer class="sf-footer">
+  <div class="sf-wrap">
+    <div class="sf-footer__grid">
+      <div module="Layout_footer">
+        <h2>COMPANY INFO</h2>
+        <p>상호 {$company_name} · 대표 {$president_name} · 대표전화 {$phone}</p>
+        <p>사업자등록번호 {$company_regno} <a href="#none" onclick="{$action_biz_info}">[사업자정보확인]</a></p>
+        <p>통신판매업신고 {$network_regno}</p>
+        <p>주소 {$mall_zipcode} {$mall_addr1} {$mall_addr2}</p>
+        <p>개인정보관리책임자 {$cpo_name} · 호스팅제공자 카페24(주)</p>
+      </div>
+      <div>
+        <h2>CS CENTER</h2>
+        <p class="sf-footer__tel">010-2505-0422</p>
+        <p>평일 오전 10:00 - 오후 5:00<br/>점심 오후 12:00 - 오후 1:00<br/>토 · 일 · 공휴일 휴무</p>
+        <div class="sf-footer__sns">
+          <a href="https://www.instagram.com/scentfarm_store" target="_blank" rel="noopener" aria-label="인스타그램 (새 창)"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="0.6" fill="currentColor"/></svg></a>
+          <a href="https://www.facebook.com/Scentfarm.store" target="_blank" rel="noopener" aria-label="페이스북 (새 창)"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M14.5 8.5H16V5h-2a3.5 3.5 0 0 0-3.5 3.5V11H8.5v3.5h2V20h3.5v-5.5h2.2l.3-3.5H14v-1.7a.8.8 0 0 1 .5-.8z"/></svg></a>
+          <a href="https://talk.naver.com/ct/wc015y" target="_blank" rel="noopener" aria-label="네이버 톡톡 문의 (새 창)"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H9l-4 3.5V16H4z"/></svg></a>
+        </div>
+      </div>
+      <div>
+        <h2>BANK INFO</h2>
+        <p>국민은행 301201-04-387898<br/>예금주 이연정(센트팜)</p>
+        <h2 style="margin-top:20px">RETURN &amp; EXCHANGE</h2>
+        <p>보내실 곳: 경기도 파주시 송학1길 35, 3동 센트팜<br/>단순변심 교환 · 반품은 택배비를 부담해주셔야 합니다.</p>
+      </div>
+    </div>
+    <ul class="sf-footer__links">
+      <li><a href="/shopinfo/company.html">회사소개</a></li>
+      <li><a href="/member/agreement.html">이용약관</a></li>
+      <li class="is-strong"><a href="/member/privacy.html">개인정보처리방침</a></li>
+      <li><a href="/shopinfo/guide.html">이용안내</a></li>
+    </ul>
+    <p class="sf-footer__copy">© scentfarm. All rights reserved.</p>
+  </div>
+</footer>
+
+<div class="sf-float">
+  <button class="sf-share" type="button" aria-label="공유하기"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg></button>
+  <a href="#" aria-label="맨 위로"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20V5M6 11l6-6 6 6"/></svg></a>
+</div>
+
+<!--@js(/sf/js/sf.js)-->
+</body>
+</html>

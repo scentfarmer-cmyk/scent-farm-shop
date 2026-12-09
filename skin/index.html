@@ -1,0 +1,233 @@
+<!--@layout(/layout/basic/layout.html)-->
+<script>document.body.classList.add('sf-home');</script>
+
+<!--
+  ============================================================
+  [메인 배너] 영상 · 이미지 슬라이드
+  - 영상 파일: 카페24 관리자 > 디자인 > 웹FTP 에서 /web/upload/sf/ 폴더에 올리고 아래 src 를 맞춰 주세요.
+    권장: MP4(H.264), 가로 1920 이상, 20초 안팎, 10MB 이하, 소리 없음.
+  - poster: 영상이 뜨기 전 잠깐 보이는 첫 장면 이미지(JPG). 영상과 같은 이름으로 올리면 편합니다.
+  - 영상이 하나뿐이면 두 번째 <li> 를 통째로 지우세요. 이미지 슬라이드도 같은 방법으로 늘리거나 지웁니다.
+  ============================================================
+-->
+<section class="sf-hero" id="top" aria-roledescription="carousel" aria-label="메인 배너">
+  <ul class="sf-hero__slides">
+    <li class="sf-hero__slide" aria-roledescription="slide" aria-label="1">
+      <div class="sf-slot"><p class="sf-slot__note"><strong>영상 1 자리</strong>/web/upload/sf/main-video-1.mp4 파일을 올려 주세요</p></div>
+      <video src="/web/upload/sf/main-video-1.mp4" poster="/web/upload/sf/main-video-1.jpg" muted="muted" loop="loop" playsinline="playsinline" preload="metadata"></video>
+    </li>
+    <li class="sf-hero__slide" aria-roledescription="slide" aria-label="2">
+      <div class="sf-slot"><p class="sf-slot__note"><strong>영상 2 자리 (선택)</strong>/web/upload/sf/main-video-2.mp4 파일을 올려 주세요</p></div>
+      <video src="/web/upload/sf/main-video-2.mp4" poster="/web/upload/sf/main-video-2.jpg" muted="muted" loop="loop" playsinline="playsinline" preload="none"></video>
+    </li>
+    <li class="sf-hero__slide" aria-roledescription="slide" aria-label="3">
+      <!-- 기획전 이미지: 가로 1920 × 세로 1100 권장. href 는 누르면 갈 기획전/카테고리 주소 -->
+      <div class="sf-slot"><p class="sf-slot__note"><strong>기획전 이미지 자리</strong>/web/upload/sf/main-event.jpg 파일을 올려 주세요</p></div>
+      <a href="/product/list.html?cate_no=46" style="position:relative"><img src="/web/upload/sf/main-event.jpg" alt="크리스마스 기획전 보러 가기" onerror="this.style.display='none'"/></a>
+    </li>
+  </ul>
+  <div class="sf-hero__shade" aria-hidden="true"></div>
+  <div class="sf-snow" aria-hidden="true"></div>
+  <div class="sf-hero__controls">
+    <div class="sf-hero__dots" style="display:flex"></div>
+    <button class="sf-play" type="button" aria-pressed="true" aria-label="배너 자동 넘김 정지">
+      <svg class="sf-ico-pause" width="10" height="10" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="5" y="4" width="5" height="16"/><rect x="14" y="4" width="5" height="16"/></svg>
+      <svg class="sf-ico-play" width="10" height="10" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4l13 8-13 8z"/></svg>
+    </button>
+  </div>
+</section>
+
+<div class="sf-memband">
+  <p><a href="/member/join.html">센트팜 회원 가입하고 <span class="sf-mark">적립금 1,000P</span> 받아가세요</a><a class="sf-memband__go" href="/member/join.html">회원가입</a></p>
+</div>
+
+<!--
+  [상품 줄] 각 줄의 상품은 카페24 관리자 > 상품 > 상품 진열 > 메인 진열 에서 고릅니다.
+  product_listmain_숫자 가 관리자의 진열 그룹 번호와 같아야 합니다. ($count = 보여줄 개수)
+-->
+<main class="sf-wrap sf-main">
+  <section class="sf-sec" id="sf-best" aria-labelledby="sf-best-t">
+    <div class="sf-sec__head"><h2 class="sf-sec__title" id="sf-best-t">BEST ITEM</h2><p class="sf-sec__sub">지금 가장 많이 찾는 상품</p></div>
+    <div module="product_listmain_1">
+      <!--
+        $count = 8
+        $basket_result = /product/add_basket.html
+        $basket_option = /product/basket_option.html
+        
+      -->
+      <ul class="sf-grid">
+        <li class="sf-card" id="anchorBoxId_{$product_no}">
+          <a class="sf-card__img" href="/product/detail.html{$param}"><img src="{$image_medium}" alt="" loading="lazy"/></a>
+          <button class="sf-card__cart" type="button" data-no="{$product_no}" aria-label="장바구니 담기"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8h14l-1.2 11.1a1 1 0 0 1-1 .9H7.2a1 1 0 0 1-1-.9z"/><path d="M9 8V6.5a3 3 0 0 1 6 0V8"/></svg></button>
+          <span class="sf-card__brand">센트팜</span>
+          <a class="sf-card__name" href="/product/detail.html{$param}">{$product_name}</a>
+          <ul module="product_ListItem" class="sf-card__spec">
+            <li class="{$item_class}"><strong class="title {$item_title_display|display}">{$item_title} :</strong> {$item_content}</li>
+          </ul>
+        </li>
+      </ul>
+    </div>
+  </section>
+  <section class="sf-sec sf-sec--xmas" id="sf-xmas" aria-labelledby="sf-xmas-t">
+    <div class="sf-sec__head"><h2 class="sf-sec__title" id="sf-xmas-t">X-MAS</h2><a class="sf-sec__more" href="/product/list.html?cate_no=46">더보기 <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></a></div>
+    <div module="product_listmain_4">
+      <!--
+        $count = 4
+        $basket_result = /product/add_basket.html
+        $basket_option = /product/basket_option.html
+        계절 줄: 크리스마스가 끝나면 제목과 더보기 주소를 다음 계절 카테고리로 바꾸세요
+      -->
+      <ul class="sf-grid">
+        <li class="sf-card" id="anchorBoxId_{$product_no}">
+          <a class="sf-card__img" href="/product/detail.html{$param}"><img src="{$image_medium}" alt="" loading="lazy"/></a>
+          <button class="sf-card__cart" type="button" data-no="{$product_no}" aria-label="장바구니 담기"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8h14l-1.2 11.1a1 1 0 0 1-1 .9H7.2a1 1 0 0 1-1-.9z"/><path d="M9 8V6.5a3 3 0 0 1 6 0V8"/></svg></button>
+          <span class="sf-card__brand">센트팜</span>
+          <a class="sf-card__name" href="/product/detail.html{$param}">{$product_name}</a>
+          <ul module="product_ListItem" class="sf-card__spec">
+            <li class="{$item_class}"><strong class="title {$item_title_display|display}">{$item_title} :</strong> {$item_content}</li>
+          </ul>
+        </li>
+      </ul>
+    </div>
+  </section>
+  <section class="sf-sec" id="sf-camping" aria-labelledby="sf-camping-t">
+    <div class="sf-sec__head"><h2 class="sf-sec__title" id="sf-camping-t">CAMPING</h2><a class="sf-sec__more" href="/product/list.html?cate_no=24">더보기 <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></a></div>
+    <div module="product_listmain_5">
+      <!--
+        $count = 4
+        $basket_result = /product/add_basket.html
+        $basket_option = /product/basket_option.html
+        
+      -->
+      <ul class="sf-grid">
+        <li class="sf-card" id="anchorBoxId_{$product_no}">
+          <a class="sf-card__img" href="/product/detail.html{$param}"><img src="{$image_medium}" alt="" loading="lazy"/></a>
+          <button class="sf-card__cart" type="button" data-no="{$product_no}" aria-label="장바구니 담기"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8h14l-1.2 11.1a1 1 0 0 1-1 .9H7.2a1 1 0 0 1-1-.9z"/><path d="M9 8V6.5a3 3 0 0 1 6 0V8"/></svg></button>
+          <span class="sf-card__brand">센트팜</span>
+          <a class="sf-card__name" href="/product/detail.html{$param}">{$product_name}</a>
+          <ul module="product_ListItem" class="sf-card__spec">
+            <li class="{$item_class}"><strong class="title {$item_title_display|display}">{$item_title} :</strong> {$item_content}</li>
+          </ul>
+        </li>
+      </ul>
+    </div>
+  </section>
+  <section class="sf-sec" id="sf-picnic" aria-labelledby="sf-picnic-t">
+    <div class="sf-sec__head"><h2 class="sf-sec__title" id="sf-picnic-t">PICNIC</h2><a class="sf-sec__more" href="/product/list.html?cate_no=26">더보기 <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></a></div>
+    <div module="product_listmain_6">
+      <!--
+        $count = 4
+        $basket_result = /product/add_basket.html
+        $basket_option = /product/basket_option.html
+        
+      -->
+      <ul class="sf-grid">
+        <li class="sf-card" id="anchorBoxId_{$product_no}">
+          <a class="sf-card__img" href="/product/detail.html{$param}"><img src="{$image_medium}" alt="" loading="lazy"/></a>
+          <button class="sf-card__cart" type="button" data-no="{$product_no}" aria-label="장바구니 담기"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8h14l-1.2 11.1a1 1 0 0 1-1 .9H7.2a1 1 0 0 1-1-.9z"/><path d="M9 8V6.5a3 3 0 0 1 6 0V8"/></svg></button>
+          <span class="sf-card__brand">센트팜</span>
+          <a class="sf-card__name" href="/product/detail.html{$param}">{$product_name}</a>
+          <ul module="product_ListItem" class="sf-card__spec">
+            <li class="{$item_class}"><strong class="title {$item_title_display|display}">{$item_title} :</strong> {$item_content}</li>
+          </ul>
+        </li>
+      </ul>
+    </div>
+  </section>
+  <section class="sf-sec" id="sf-interior" aria-labelledby="sf-interior-t">
+    <div class="sf-sec__head"><h2 class="sf-sec__title" id="sf-interior-t">INTERIOR</h2><a class="sf-sec__more" href="/product/list.html?cate_no=25">더보기 <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></a></div>
+    <div module="product_listmain_7">
+      <!--
+        $count = 4
+        $basket_result = /product/add_basket.html
+        $basket_option = /product/basket_option.html
+        
+      -->
+      <ul class="sf-grid">
+        <li class="sf-card" id="anchorBoxId_{$product_no}">
+          <a class="sf-card__img" href="/product/detail.html{$param}"><img src="{$image_medium}" alt="" loading="lazy"/></a>
+          <button class="sf-card__cart" type="button" data-no="{$product_no}" aria-label="장바구니 담기"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8h14l-1.2 11.1a1 1 0 0 1-1 .9H7.2a1 1 0 0 1-1-.9z"/><path d="M9 8V6.5a3 3 0 0 1 6 0V8"/></svg></button>
+          <span class="sf-card__brand">센트팜</span>
+          <a class="sf-card__name" href="/product/detail.html{$param}">{$product_name}</a>
+          <ul module="product_ListItem" class="sf-card__spec">
+            <li class="{$item_class}"><strong class="title {$item_title_display|display}">{$item_title} :</strong> {$item_content}</li>
+          </ul>
+        </li>
+      </ul>
+    </div>
+  </section>
+</main>
+
+<section class="sf-brand" aria-label="센트팜 소개">
+  <span class="sf-logo__mark" role="img" aria-label="SCENT FARM"></span>
+  <p class="sf-brand__line">센스있는 감성캠핑 &amp; 인테리어소품 스토어</p>
+  <div class="sf-brand__actions">
+    <a class="sf-btn sf-btn--solid" href="https://pf.kakao.com/" target="_blank" rel="noopener">카카오톡 채널 추가</a>
+    <a class="sf-btn" href="/member/join.html">회원가입하기</a>
+  </div>
+</section>
+
+<div class="sf-wrap">
+  <section class="sf-sec" id="sf-pick" aria-labelledby="sf-pick-t">
+    <div class="sf-sec__head"><h2 class="sf-sec__title" id="sf-pick-t">MD PICK</h2><p class="sf-sec__sub">센트팜이 고른 이번 주 상품</p></div>
+    <div module="product_listmain_3">
+      <!--
+        $count = 3
+        $basket_result = /product/add_basket.html
+        $basket_option = /product/basket_option.html
+        
+      -->
+      <ul class="sf-grid sf-grid--3">
+        <li class="sf-card" id="anchorBoxId_{$product_no}">
+          <a class="sf-card__img" href="/product/detail.html{$param}"><img src="{$image_medium}" alt="" loading="lazy"/></a>
+          <button class="sf-card__cart" type="button" data-no="{$product_no}" aria-label="장바구니 담기"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8h14l-1.2 11.1a1 1 0 0 1-1 .9H7.2a1 1 0 0 1-1-.9z"/><path d="M9 8V6.5a3 3 0 0 1 6 0V8"/></svg></button>
+          <span class="sf-card__brand">센트팜</span>
+          <a class="sf-card__name" href="/product/detail.html{$param}">{$product_name}</a>
+          <ul module="product_ListItem" class="sf-card__spec">
+            <li class="{$item_class}"><strong class="title {$item_title_display|display}">{$item_title} :</strong> {$item_content}</li>
+          </ul>
+        </li>
+      </ul>
+    </div>
+  </section>
+</div>
+
+<section class="sf-perks" aria-labelledby="sf-perks-t" style="margin-top:104px">
+  <h2 class="sf-perks__title" id="sf-perks-t">센트팜 고객님을 위한 혜택</h2>
+  <ul class="sf-perks__list">
+    <li class="sf-ticket">
+      <div class="sf-ticket__body"><p class="sf-ticket__brand">센트팜</p><p class="sf-ticket__big">1,000P</p><p class="sf-ticket__desc">회원가입 적립금</p></div>
+      <a class="sf-ticket__go" href="/member/join.html"><i aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="10" cy="8" r="4"/><path d="M3 20c.8-3.5 3.6-5.5 7-5.5M18 14v6M15 17h6"/></svg></i>가입하기</a>
+    </li>
+    <li class="sf-ticket">
+      <div class="sf-ticket__body"><p class="sf-ticket__brand">카카오톡 채널</p><p class="sf-ticket__big">새 소식</p><p class="sf-ticket__desc">신상품 · 기획전 소식을 먼저 받아보세요</p></div>
+      <a class="sf-ticket__go" href="https://pf.kakao.com/" target="_blank" rel="noopener"><i aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M12 4C7 4 3 7.1 3 11c0 2.5 1.7 4.7 4.2 5.9L6.5 20l3.6-2.3c.6.1 1.2.1 1.9.1 5 0 9-3.1 9-7S17 4 12 4z"/></svg></i>채널 추가</a>
+    </li>
+  </ul>
+</section>
+
+<div class="sf-wrap">
+  <section class="sf-sec" id="sf-all" aria-labelledby="sf-all-t">
+    <div class="sf-sec__head"><h2 class="sf-sec__title" id="sf-all-t">ALL PRODUCT</h2></div>
+    <div module="product_listmain_2">
+      <!--
+        $count = 10
+        $basket_result = /product/add_basket.html
+        $basket_option = /product/basket_option.html
+        
+      -->
+      <ul class="sf-grid sf-grid--5">
+        <li class="sf-card" id="anchorBoxId_{$product_no}">
+          <a class="sf-card__img" href="/product/detail.html{$param}"><img src="{$image_medium}" alt="" loading="lazy"/></a>
+          <button class="sf-card__cart" type="button" data-no="{$product_no}" aria-label="장바구니 담기"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8h14l-1.2 11.1a1 1 0 0 1-1 .9H7.2a1 1 0 0 1-1-.9z"/><path d="M9 8V6.5a3 3 0 0 1 6 0V8"/></svg></button>
+          <span class="sf-card__brand">센트팜</span>
+          <a class="sf-card__name" href="/product/detail.html{$param}">{$product_name}</a>
+          <ul module="product_ListItem" class="sf-card__spec">
+            <li class="{$item_class}"><strong class="title {$item_title_display|display}">{$item_title} :</strong> {$item_content}</li>
+          </ul>
+        </li>
+      </ul>
+    </div>
+  </section>
+  <div class="sf-more-wrap" style="padding-bottom:104px"><a class="sf-btn" href="/product/list.html?cate_no=23">전체상품 보기</a></div>
+</div>

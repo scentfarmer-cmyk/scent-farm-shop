@@ -1,0 +1,245 @@
+<!doctype html>
+<html lang="ko" data-sf-preview>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>센트팜 - 센스있는 감성캠핑 &amp; 인테리어소품 스토어 (새 디자인 미리보기)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&amp;display=swap">
+<link rel="stylesheet" href="../skin/sf/css/sf.css">
+<script>
+  // 미리보기 전용: 주소 끝에 ?season=xmas 를 붙이면 크리스마스 모드
+  if (/season=xmas/.test(location.search)) document.documentElement.className = 'sf-xmas-pending';
+</script>
+</head>
+<body class="sf-page">
+<script>if (document.documentElement.className === 'sf-xmas-pending') document.body.classList.add('sf-season-xmas');</script>
+
+<!-- compact bar shown after the banner scrolls away -->
+<div class="sf-sticky" aria-hidden="true">
+  <div class="sf-wrap sf-sticky__in">
+    <a class="sf-logo" href="#top" tabindex="-1"><span class="sf-logo__mark" role="img" aria-label="SCENT FARM 홈"></span></a>
+    <nav class="sf-sticky__nav" aria-label="스토어 메뉴 (요약)">
+      <ul>
+        <li><a href="#sf-best" tabindex="-1">베스트</a></li>
+        <li><a href="#sf-xmas" tabindex="-1">크리스마스</a></li>
+        <li><a href="#sf-camping" tabindex="-1">캠핑</a></li>
+        <li><a href="#sf-picnic" tabindex="-1">피크닉</a></li>
+        <li><a href="#sf-interior" tabindex="-1">인테리어</a></li>
+        <li><a href="#sf-all" tabindex="-1">전체상품</a></li>
+      </ul>
+    </nav>
+    <a class="sf-sticky__cart" href="https://scentfarm.co.kr/order/basket.html" tabindex="-1">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8h14l-1.2 11.1a1 1 0 0 1-1 .9H7.2a1 1 0 0 1-1-.9z"/><path d="M9 8V6.5a3 3 0 0 1 6 0V8"/></svg>
+      <span class="sf-sticky__cart-text">장바구니</span><span class="sf-count">0</span>
+    </a>
+  </div>
+</div>
+
+<header class="sf-header">
+  <div class="sf-topbar">
+    <div class="sf-wrap sf-topbar__in">
+      <span class="sf-topbar__name">SCENT FARM OFFICIAL STORE</span>
+      <ul class="sf-topbar__links">
+        <li><a href="https://scentfarm.co.kr/member/login.html">로그인</a></li>
+        <li><a href="https://scentfarm.co.kr/member/join.html">회원가입 <span class="sf-topbar__point sf-topbar__hide-m">+1,000P</span></a></li>
+        <li class="sf-topbar__hide-m"><a href="https://scentfarm.co.kr/myshop/index.html">마이페이지</a></li>
+        <li><a href="https://scentfarm.co.kr/order/basket.html">장바구니<span class="sf-count">0</span></a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="sf-wrap sf-mast">
+    <div class="sf-mast__left">
+      <a class="sf-pill" href="https://pf.kakao.com/" target="_blank" rel="noopener" aria-label="카카오톡 채널 추가 (새 창)">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M12 4C7 4 3 7.1 3 11c0 2.5 1.7 4.7 4.2 5.9L6.5 20l3.6-2.3c.6.1 1.2.1 1.9.1 5 0 9-3.1 9-7S17 4 12 4z"/></svg>
+        <span>카카오톡 채널 추가</span>
+      </a>
+      <a class="sf-pill sf-pill--join" href="https://scentfarm.co.kr/member/join.html"><span>회원가입</span></a>
+    </div>
+    <a class="sf-logo" href="#top"><span class="sf-logo__mark" role="img" aria-label="SCENT FARM 센트팜 홈"></span></a>
+    <form class="sf-search" role="search" action="https://scentfarm.co.kr/product/search.html" method="get">
+      <label class="sf-sr" for="sf-q">상품 검색</label>
+      <input id="sf-q" name="keyword" type="search" placeholder="검색어를 입력해주세요" autocomplete="off">
+      <button type="submit" aria-label="검색"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg></button>
+    </form>
+  </div>
+  <nav class="sf-wrap sf-nav" aria-label="스토어 메뉴">
+    <ul class="sf-nav__list">
+      <li><a href="#sf-best">베스트</a></li>
+      <li class="is-season"><a href="https://scentfarm.co.kr/product/list.html?cate_no=46">크리스마스</a></li>
+      <li><a href="https://scentfarm.co.kr/product/list.html?cate_no=24">캠핑</a></li>
+      <li><a href="https://scentfarm.co.kr/product/list.html?cate_no=26">피크닉</a></li>
+      <li><a href="https://scentfarm.co.kr/product/list.html?cate_no=25">인테리어</a></li>
+      <li><a href="https://scentfarm.co.kr/product/list.html?cate_no=23">전체상품</a></li>
+      <li><a href="https://scentfarm.co.kr/myshop/regular_delivery.html">정기배송</a></li>
+      <li><a href="https://scentfarm.co.kr/board/공지사항/1/">공지사항</a></li>
+    </ul>
+  </nav>
+</header>
+
+<script>document.body.classList.add('sf-home');</script>
+<section class="sf-hero" id="top" aria-roledescription="carousel" aria-label="메인 배너">
+  <ul class="sf-hero__slides">
+    <li class="sf-hero__slide is-empty" aria-roledescription="slide" aria-label="1 / 3">
+      <div class="sf-slot"><p class="sf-slot__note"><strong>영상 1 자리</strong>사장님이 준비하신 영상이 이곳에 자동재생됩니다 (무음 · 반복)</p></div>
+      <video muted loop playsinline preload="metadata"></video>
+    </li>
+    <li class="sf-hero__slide is-empty" aria-roledescription="slide" aria-label="2 / 3">
+      <div class="sf-slot"><p class="sf-slot__note"><strong>영상 2 자리 (선택)</strong>영상이 하나뿐이면 이 칸은 지우면 됩니다</p></div>
+      <video muted loop playsinline preload="none"></video>
+    </li>
+    <li class="sf-hero__slide" aria-roledescription="slide" aria-label="3 / 3">
+      <div class="sf-slot"><p class="sf-slot__note"><strong>기획전 이미지 자리</strong>가로 1920 × 세로 1100 이미지 권장 · 누르면 기획전으로 이동</p></div>
+    </li>
+  </ul>
+  <div class="sf-hero__shade" aria-hidden="true"></div>
+  <div class="sf-snow" aria-hidden="true"></div>
+
+
+  <div class="sf-hero__controls">
+    <div class="sf-hero__dots" style="display:flex"></div>
+    <button class="sf-play" type="button" aria-pressed="true" aria-label="배너 자동 넘김 정지">
+      <svg class="sf-ico-pause" width="10" height="10" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="5" y="4" width="5" height="16"/><rect x="14" y="4" width="5" height="16"/></svg>
+      <svg class="sf-ico-play" width="10" height="10" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4l13 8-13 8z"/></svg>
+    </button>
+  </div>
+</section>
+
+<div class="sf-memband">
+  <p><a href="https://scentfarm.co.kr/member/join.html">센트팜 회원 가입하고 <span class="sf-mark">적립금 1,000P</span> 받아가세요</a><a class="sf-memband__go" href="https://scentfarm.co.kr/member/join.html">회원가입</a></p>
+</div>
+
+<main class="sf-wrap sf-main">
+  <section class="sf-sec" id="sf-best" aria-labelledby="sf-best-t">
+    <div class="sf-sec__head"><h2 class="sf-sec__title" id="sf-best-t">BEST ITEM</h2><p class="sf-sec__sub">지금 가장 많이 찾는 상품</p></div>
+    <ul class="sf-grid" data-list="best" data-count="4"></ul>
+  </section>
+  <section class="sf-sec sf-sec--xmas" id="sf-xmas" aria-labelledby="sf-xmas-t">
+    <div class="sf-sec__head"><h2 class="sf-sec__title" id="sf-xmas-t">X-MAS</h2><a class="sf-sec__more" href="https://scentfarm.co.kr/product/list.html?cate_no=46">더보기 <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></a></div>
+    <ul class="sf-grid" data-list="xmas"></ul>
+  </section>
+  <section class="sf-sec" id="sf-camping" aria-labelledby="sf-camping-t">
+    <div class="sf-sec__head"><h2 class="sf-sec__title" id="sf-camping-t">CAMPING</h2><a class="sf-sec__more" href="https://scentfarm.co.kr/product/list.html?cate_no=24">더보기 <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></a></div>
+    <ul class="sf-grid" data-list="camping"></ul>
+  </section>
+  <section class="sf-sec" id="sf-picnic" aria-labelledby="sf-picnic-t">
+    <div class="sf-sec__head"><h2 class="sf-sec__title" id="sf-picnic-t">PICNIC</h2><a class="sf-sec__more" href="https://scentfarm.co.kr/product/list.html?cate_no=26">더보기 <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></a></div>
+    <ul class="sf-grid" data-list="picnic"></ul>
+  </section>
+  <section class="sf-sec" id="sf-interior" aria-labelledby="sf-interior-t">
+    <div class="sf-sec__head"><h2 class="sf-sec__title" id="sf-interior-t">INTERIOR</h2><a class="sf-sec__more" href="https://scentfarm.co.kr/product/list.html?cate_no=25">더보기 <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></a></div>
+    <ul class="sf-grid" data-list="interior"></ul>
+  </section>
+</main>
+
+<section class="sf-brand" aria-label="센트팜 소개">
+  <span class="sf-logo__mark" role="img" aria-label="SCENT FARM"></span>
+  <p class="sf-brand__line">센스있는 감성캠핑 &amp; 인테리어소품 스토어</p>
+  <div class="sf-brand__actions">
+    <a class="sf-btn sf-btn--solid" href="https://pf.kakao.com/" target="_blank" rel="noopener">카카오톡 채널 추가</a>
+    <a class="sf-btn" href="https://scentfarm.co.kr/member/join.html">회원가입하기</a>
+  </div>
+</section>
+
+<div class="sf-wrap">
+  <section class="sf-sec" id="sf-pick" aria-labelledby="sf-pick-t">
+    <div class="sf-sec__head"><h2 class="sf-sec__title" id="sf-pick-t">MD PICK</h2><p class="sf-sec__sub">센트팜이 고른 이번 주 상품</p></div>
+    <ul class="sf-grid sf-grid--3" data-list="best" data-from="4" data-count="3"></ul>
+  </section>
+</div>
+
+<section class="sf-perks" aria-labelledby="sf-perks-t" style="margin-top:104px">
+  <h2 class="sf-perks__title" id="sf-perks-t">센트팜 고객님을 위한 혜택</h2>
+  <ul class="sf-perks__list">
+    <li class="sf-ticket">
+      <div class="sf-ticket__body"><p class="sf-ticket__brand">센트팜</p><p class="sf-ticket__big">1,000P</p><p class="sf-ticket__desc">회원가입 적립금</p></div>
+      <a class="sf-ticket__go" href="https://scentfarm.co.kr/member/join.html"><i aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="10" cy="8" r="4"/><path d="M3 20c.8-3.5 3.6-5.5 7-5.5M18 14v6M15 17h6"/></svg></i>가입하기</a>
+    </li>
+    <li class="sf-ticket">
+      <div class="sf-ticket__body"><p class="sf-ticket__brand">카카오톡 채널</p><p class="sf-ticket__big">새 소식</p><p class="sf-ticket__desc">신상품 · 기획전 소식을 먼저 받아보세요</p></div>
+      <a class="sf-ticket__go" href="https://pf.kakao.com/" target="_blank" rel="noopener"><i aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M12 4C7 4 3 7.1 3 11c0 2.5 1.7 4.7 4.2 5.9L6.5 20l3.6-2.3c.6.1 1.2.1 1.9.1 5 0 9-3.1 9-7S17 4 12 4z"/></svg></i>채널 추가</a>
+    </li>
+  </ul>
+</section>
+
+<div class="sf-wrap">
+  <section class="sf-sec" id="sf-all" aria-labelledby="sf-all-t" style="padding-bottom:104px">
+    <div class="sf-sec__head"><h2 class="sf-sec__title" id="sf-all-t">ALL PRODUCT</h2></div>
+    <ul class="sf-grid sf-grid--5" data-list="all"></ul>
+    <div class="sf-more-wrap"><a class="sf-btn" href="https://scentfarm.co.kr/product/list.html?cate_no=23">전체상품 보기</a></div>
+  </section>
+</div>
+
+<footer class="sf-footer">
+  <div class="sf-wrap">
+    <div class="sf-footer__grid">
+      <div>
+        <h2>COMPANY INFO</h2>
+        <p>상호 scentfarm · 대표 이연정 · 대표전화 010-2505-0422</p>
+        <p>사업자등록번호 827-71-00220 <a href="https://www.ftc.go.kr/bizCommPop.do?wrkr_no=8277100220" target="_blank" rel="noopener">[사업자정보확인]</a></p>
+        <p>통신판매업신고 2022-경기파주-3300</p>
+        <p>주소 10909 경기도 파주시 송학1길 35 (야당동) 3동 센트팜</p>
+        <p>개인정보관리책임자 이연정 · 호스팅제공자 카페24(주)</p>
+      </div>
+      <div>
+        <h2>CS CENTER</h2>
+        <p class="sf-footer__tel">010-2505-0422</p>
+        <p>평일 오전 10:00 - 오후 5:00<br>점심 오후 12:00 - 오후 1:00<br>토 · 일 · 공휴일 휴무</p>
+        <div class="sf-footer__sns">
+          <a href="https://www.instagram.com/scentfarm_store" target="_blank" rel="noopener" aria-label="인스타그램 (새 창)"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="0.6" fill="currentColor"/></svg></a>
+          <a href="https://www.facebook.com/Scentfarm.store" target="_blank" rel="noopener" aria-label="페이스북 (새 창)"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M14.5 8.5H16V5h-2a3.5 3.5 0 0 0-3.5 3.5V11H8.5v3.5h2V20h3.5v-5.5h2.2l.3-3.5H14v-1.7a.8.8 0 0 1 .5-.8z"/></svg></a>
+          <a href="https://talk.naver.com/ct/wc015y" target="_blank" rel="noopener" aria-label="네이버 톡톡 문의 (새 창)"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H9l-4 3.5V16H4z"/></svg></a>
+        </div>
+      </div>
+      <div>
+        <h2>BANK INFO</h2>
+        <p>국민은행 301201-04-387898<br>예금주 이연정(센트팜)</p>
+        <h2 style="margin-top:20px">RETURN &amp; EXCHANGE</h2>
+        <p>보내실 곳: 경기도 파주시 송학1길 35, 3동 센트팜<br>단순변심 교환 · 반품은 택배비를 부담해주셔야 합니다.</p>
+      </div>
+    </div>
+    <ul class="sf-footer__links">
+      <li><a href="https://scentfarm.co.kr/shopinfo/company.html">회사소개</a></li>
+      <li><a href="https://scentfarm.co.kr/member/agreement.html">이용약관</a></li>
+      <li class="is-strong"><a href="https://scentfarm.co.kr/member/privacy.html">개인정보처리방침</a></li>
+      <li><a href="https://scentfarm.co.kr/shopinfo/guide.html">이용안내</a></li>
+    </ul>
+    <p class="sf-footer__copy">© scentfarm. All rights reserved.</p>
+  </div>
+</footer>
+
+<div class="sf-float">
+  <button class="sf-share" type="button" aria-label="공유하기"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg></button>
+  <a href="#top" aria-label="맨 위로"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20V5M6 11l6-6 6 6"/></svg></a>
+</div>
+
+<script src="assets/data.js"></script>
+<script>
+  // 미리보기 전용: 카페24가 그려 주는 상품 목록과 같은 모양을 실제 상품 데이터로 만든다
+  (function () {
+    var CART = '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8h14l-1.2 11.1a1 1 0 0 1-1 .9H7.2a1 1 0 0 1-1-.9z"/><path d="M9 8V6.5a3 3 0 0 1 6 0V8"/></svg>';
+    function esc(s) { return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/"/g, '&quot;'); }
+    function row(title, value) { return value ? '<li><strong class="title">' + title + ' :</strong> <span>' + esc(value) + '</span></li>' : ''; }
+    function card(p) {
+      var url = 'https://scentfarm.co.kr/product/detail.html?product_no=' + p.no;
+      var name = p.name.replace(/^센트팜\s*/, '');
+      return '<li class="sf-card" id="anchorBoxId_' + p.no + '">' +
+        '<a class="sf-card__img" href="' + url + '"><img src="' + p.local + '" alt="' + esc(p.name) + '" loading="lazy" width="720" height="720"></a>' +
+        '<button class="sf-card__cart" type="button" data-no="' + p.no + '" aria-label="' + esc(name) + ' 장바구니 담기">' + CART + '</button>' +
+        '<span class="sf-card__brand">센트팜</span>' +
+        '<a class="sf-card__name" href="' + url + '">' + esc(name) + '</a>' +
+        '<ul class="sf-card__spec">' + row('소비자가', p.orig) + row('판매가', p.price) + row('최적할인가', p.best) + '</ul>' +
+        (p.colors && p.colors.length ? '<span class="sf-card__chips" aria-label="색상 ' + p.colors.length + '가지">' + p.colors.map(function (c) { return '<span style="background:' + c + '"></span>'; }).join('') + '</span>' : '') +
+        '</li>';
+    }
+    document.querySelectorAll('[data-list]').forEach(function (ul) {
+      var list = (window.SF_DATA[ul.getAttribute('data-list')] || []);
+      var from = +(ul.getAttribute('data-from') || 0), n = +(ul.getAttribute('data-count') || list.length);
+      ul.innerHTML = list.slice(from, from + n).map(card).join('');
+    });
+  })();
+</script>
+<script src="../skin/sf/js/sf.js"></script>
+</body>
+</html>
