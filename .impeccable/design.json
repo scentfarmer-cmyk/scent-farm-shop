@@ -1,0 +1,496 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-09T03:30:22+00:00",
+  "title": "Design System: SCENT FARM",
+  "extensions": {
+    "colorMeta": {
+      "ink": {
+        "role": "neutral",
+        "displayName": "Ink",
+        "canonical": "#1a1a1a",
+        "oklch": "oklch(21.8% 0.000 89.9)",
+        "tonalRamp": [
+          "#0b0b0b",
+          "#252525",
+          "#424242",
+          "#616161",
+          "#828282",
+          "#a5a5a5",
+          "#c9c9c9",
+          "#eeeeee"
+        ]
+      },
+      "ink-sub": {
+        "role": "neutral",
+        "displayName": "Ink Sub",
+        "canonical": "#5f5f5b",
+        "oklch": "oklch(48.4% 0.006 106.6)",
+        "tonalRamp": [
+          "#0b0b0a",
+          "#252523",
+          "#42423f",
+          "#61615e",
+          "#83837f",
+          "#a5a5a2",
+          "#c9c9c7",
+          "#eeeeed"
+        ]
+      },
+      "ink-faint": {
+        "role": "neutral",
+        "displayName": "Ink Faint",
+        "canonical": "#6b6b67",
+        "oklch": "oklch(52.7% 0.006 106.6)",
+        "tonalRamp": [
+          "#0b0b0a",
+          "#252523",
+          "#42423f",
+          "#61615e",
+          "#82837f",
+          "#a5a5a2",
+          "#c9c9c7",
+          "#eeeeed"
+        ]
+      },
+      "line": {
+        "role": "neutral",
+        "displayName": "Line",
+        "canonical": "#e4e3df",
+        "oklch": "oklch(91.5% 0.005 95.1)",
+        "tonalRamp": [
+          "#0b0b0a",
+          "#252523",
+          "#434240",
+          "#62615e",
+          "#83827f",
+          "#a6a5a2",
+          "#cac9c7",
+          "#efeeed"
+        ]
+      },
+      "band": {
+        "role": "neutral",
+        "displayName": "Band",
+        "canonical": "#f3f3f1",
+        "oklch": "oklch(96.4% 0.003 106.4)",
+        "tonalRamp": [
+          "#0b0b0b",
+          "#252524",
+          "#424241",
+          "#616160",
+          "#828281",
+          "#a5a5a4",
+          "#c9c9c8",
+          "#eeeeee"
+        ]
+      },
+      "tile": {
+        "role": "neutral",
+        "displayName": "Tile",
+        "canonical": "#ecebe7",
+        "oklch": "oklch(94.0% 0.005 95.1)",
+        "tonalRamp": [
+          "#0b0b0a",
+          "#252523",
+          "#424240",
+          "#62615e",
+          "#83827f",
+          "#a6a5a2",
+          "#cac9c7",
+          "#efeeed"
+        ]
+      },
+      "paper": {
+        "role": "neutral",
+        "displayName": "Paper",
+        "canonical": "#ffffff",
+        "oklch": "oklch(100.0% 0.000 89.9)",
+        "tonalRamp": [
+          "#0b0b0b",
+          "#252525",
+          "#424242",
+          "#616161",
+          "#828282",
+          "#a5a5a5",
+          "#c9c9c9",
+          "#eeeeee"
+        ]
+      },
+      "hero-night": {
+        "role": "neutral",
+        "displayName": "Hero Night",
+        "canonical": "#151515",
+        "oklch": "oklch(19.6% 0.000 89.9)",
+        "tonalRamp": [
+          "#0b0b0b",
+          "#252525",
+          "#424242",
+          "#616161",
+          "#828282",
+          "#a5a5a5",
+          "#c9c9c9",
+          "#eeeeee"
+        ]
+      },
+      "signal-yellow": {
+        "role": "primary",
+        "displayName": "Signal Yellow",
+        "canonical": "#ffd23f",
+        "oklch": "oklch(87.9% 0.162 90.9)",
+        "tonalRamp": [
+          "#140900",
+          "#342200",
+          "#593d00",
+          "#805b00",
+          "#a37d00",
+          "#c0a247",
+          "#dec889",
+          "#fceec6"
+        ]
+      },
+      "logo-mustard": {
+        "role": "tertiary",
+        "displayName": "Logo Mustard",
+        "canonical": "#d9a51f",
+        "oklch": "oklch(75.0% 0.147 84.5)",
+        "tonalRamp": [
+          "#140800",
+          "#362000",
+          "#5b3b00",
+          "#845800",
+          "#a77a00",
+          "#c4a053",
+          "#e1c68f",
+          "#feedca"
+        ]
+      },
+      "sale-amber": {
+        "role": "tertiary",
+        "displayName": "Sale Amber",
+        "canonical": "#a15c00",
+        "oklch": "oklch(54.2% 0.124 62.5)",
+        "tonalRamp": [
+          "#170600",
+          "#3b1c00",
+          "#623500",
+          "#8d5001",
+          "#b17232",
+          "#cd996a",
+          "#e9c09e",
+          "#ffe9d3"
+        ]
+      },
+      "xmas-red": {
+        "role": "primary",
+        "displayName": "Christmas Red",
+        "canonical": "#d4202c",
+        "oklch": "oklch(56.0% 0.211 25.0)",
+        "tonalRamp": [
+          "#210000",
+          "#4e0005",
+          "#7f0412",
+          "#b51321",
+          "#dd4443",
+          "#f57b74",
+          "#ffada5",
+          "#ffddd7"
+        ]
+      },
+      "xmas-sale-red": {
+        "role": "tertiary",
+        "displayName": "Christmas Sale Red",
+        "canonical": "#c41d28",
+        "oklch": "oklch(52.8% 0.199 25.0)",
+        "tonalRamp": [
+          "#200000",
+          "#4c0207",
+          "#7c0f16",
+          "#b11f26",
+          "#d94a48",
+          "#f17e77",
+          "#ffafa7",
+          "#ffded8"
+        ]
+      },
+      "pine": {
+        "role": "secondary",
+        "displayName": "Pine",
+        "canonical": "#1d5a3e",
+        "oklch": "oklch(42.0% 0.079 160.0)",
+        "tonalRamp": [
+          "#020e07",
+          "#112b1e",
+          "#244b38",
+          "#3a6e53",
+          "#5b9074",
+          "#87b099",
+          "#b3d2c0",
+          "#e0f4e8"
+        ]
+      },
+      "xmas-hero-night": {
+        "role": "neutral",
+        "displayName": "Christmas Hero Night",
+        "canonical": "#0e1418",
+        "oklch": "oklch(18.7% 0.012 237.5)",
+        "tonalRamp": [
+          "#0a0b0d",
+          "#222628",
+          "#3e4346",
+          "#5c6267",
+          "#7c8388",
+          "#a0a6aa",
+          "#c5cacd",
+          "#eceff1"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Home section titles in Latin caps; 22px on mobile."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Benefit band title; ticket figures at 32px/-0.02em."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "MD PICK product names, one line."
+      },
+      "price": {
+        "displayName": "Price",
+        "purpose": "Selling price with tabular figures; 20px in MD PICK, 16px on mobile."
+      },
+      "nav": {
+        "displayName": "Nav",
+        "purpose": "Category menu and section CTA labels (700 on buttons)."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Product names, clamped to two reserved lines."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Brand line, footer headings, ticket stubs."
+      }
+    },
+    "seasons": {
+      "default": {
+        "bodyClass": null,
+        "accent": "#ffd23f",
+        "onAccent": "#1a1a1a",
+        "logoOverBanner": "#ffd23f",
+        "logoOnWhite": "#d9a51f",
+        "sale": "#a15c00",
+        "benefitBand": "accent"
+      },
+      "xmas": {
+        "bodyClass": "sf-season-xmas",
+        "accent": "#d4202c",
+        "onAccent": "#ffffff",
+        "logoOverBanner": "#ffffff",
+        "logoOnWhite": "#d4202c",
+        "sale": "#c41d28",
+        "pine": "#1d5a3e",
+        "benefitBand": "pine",
+        "snow": true
+      }
+    },
+    "shadows": [
+      {
+        "name": "sticky-lift",
+        "value": "0 6px 18px rgba(0,0,0,0.06)",
+        "purpose": "Sticky bar once it slides in."
+      },
+      {
+        "name": "float-lift",
+        "value": "0 4px 14px rgba(0,0,0,0.14)",
+        "purpose": "Cart button over a product photo."
+      },
+      {
+        "name": "float-soft",
+        "value": "0 4px 14px rgba(0,0,0,0.08)",
+        "purpose": "Fixed top/share/chat buttons."
+      }
+    ],
+    "motion": [
+      {
+        "name": "sf-ease",
+        "value": "cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "The single easing for every transition."
+      },
+      {
+        "name": "color",
+        "value": "200ms",
+        "purpose": "Hover fills and outline changes."
+      },
+      {
+        "name": "reveal",
+        "value": "260ms-420ms",
+        "purpose": "Cart button reveal, floating buttons, sticky bar slide."
+      },
+      {
+        "name": "photo",
+        "value": "700ms",
+        "purpose": "Product photo scale to 1.035 on card hover."
+      },
+      {
+        "name": "slide",
+        "value": "900ms",
+        "purpose": "Banner cross-fade."
+      },
+      {
+        "name": "snow",
+        "value": "9s-16s linear infinite",
+        "purpose": "Christmas snowfall; off under reduced motion."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "tablet",
+        "value": "1100px"
+      },
+      {
+        "name": "mobile",
+        "value": "767px"
+      }
+    ],
+    "focus": {
+      "value": "2px solid var(--sf-ink); outline-offset 3px; white over the banner and header on the home page; currentColor on the accent bands",
+      "note": "Fixed after documentation: the earlier yellow ring on white failed 3:1 non-text contrast."
+    }
+  },
+  "components": [
+    {
+      "name": "Outline Button",
+      "kind": "button",
+      "refersTo": "button-outline",
+      "description": "Section call to action (전체상품 보기); fills ink on hover.",
+      "html": "<a class=\"ds-btn\" href=\"#\">전체상품 보기</a>",
+      "css": ".ds-btn { font-family: var(--sf-font, \"Noto Sans KR\", system-ui, sans-serif); display: inline-flex; align-items: center; justify-content: center; min-height: 52px; padding: 0 30px; border-radius: 6px; border: 1.5px solid var(--sf-ink, #1a1a1a); background: var(--sf-paper, #fff); color: var(--sf-ink, #1a1a1a); font-size: 15px; font-weight: 700; text-decoration: none; transition: background-color 200ms var(--sf-ease, cubic-bezier(0.16, 1, 0.3, 1)), color 200ms var(--sf-ease, cubic-bezier(0.16, 1, 0.3, 1)); } .ds-btn:hover { background: var(--sf-ink, #1a1a1a); color: #fff; } .ds-btn:focus-visible { outline: 2px solid var(--sf-ink, #1a1a1a); outline-offset: 3px; }"
+    },
+    {
+      "name": "Brand Band Buttons",
+      "kind": "button",
+      "refersTo": "button-outline",
+      "description": "Solid and outline pair on the accent band; they swap on hover.",
+      "html": "<div class=\"ds-band\"><a class=\"ds-bb ds-bb--solid\" href=\"#\">카카오톡 채널 추가</a><a class=\"ds-bb\" href=\"#\">회원가입하기</a></div>",
+      "css": ".ds-band { font-family: var(--sf-font, \"Noto Sans KR\", system-ui, sans-serif); display: flex; gap: 10px; flex-wrap: wrap; justify-content: center; padding: 32px; background: var(--sf-accent, #ffd23f); } .ds-bb { display: inline-flex; align-items: center; justify-content: center; min-width: 220px; min-height: 52px; padding: 0 30px; border-radius: 6px; border: 1.5px solid var(--sf-on-accent, #1a1a1a); background: transparent; color: var(--sf-on-accent, #1a1a1a); font-size: 15px; font-weight: 700; text-decoration: none; transition: background-color 200ms var(--sf-ease, cubic-bezier(0.16, 1, 0.3, 1)), color 200ms var(--sf-ease, cubic-bezier(0.16, 1, 0.3, 1)); } .ds-bb:hover { background: var(--sf-on-accent, #1a1a1a); color: var(--sf-accent, #ffd23f); } .ds-bb--solid { background: var(--sf-on-accent, #1a1a1a); color: var(--sf-accent, #ffd23f); } .ds-bb--solid:hover { background: transparent; color: var(--sf-on-accent, #1a1a1a); }"
+    },
+    {
+      "name": "Header Pill and Search",
+      "kind": "input",
+      "refersTo": "header-pill",
+      "description": "Pill controls in the mast; on the home page they sit over the video with a dark fill.",
+      "html": "<div class=\"ds-mast\"><button class=\"ds-pill\" type=\"button\"><svg width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M12 4C7 4 3 7.1 3 11c0 2.5 1.7 4.7 4.2 5.9L6.5 20l3.6-2.3c.6.1 1.2.1 1.9.1 5 0 9-3.1 9-7S17 4 12 4z\"/></svg>카카오톡 채널 추가</button><form class=\"ds-search\" role=\"search\"><input type=\"search\" placeholder=\"상품 검색\" aria-label=\"상품 검색\"><button type=\"submit\" aria-label=\"검색\"><svg width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" aria-hidden=\"true\"><circle cx=\"11\" cy=\"11\" r=\"7\"/><path d=\"M20 20l-3.5-3.5\"/></svg></button></form></div>",
+      "css": ".ds-mast { font-family: var(--sf-font, \"Noto Sans KR\", system-ui, sans-serif); display: flex; gap: 16px; align-items: center; color: #1a1a1a; } .ds-pill { font: inherit; display: inline-flex; align-items: center; gap: 7px; min-height: 38px; padding: 0 16px; border-radius: 999px; border: 1px solid rgba(26,26,26,0.16); background: transparent; color: inherit; font-size: 13px; font-weight: 500; cursor: pointer; transition: background-color 200ms var(--sf-ease, cubic-bezier(0.16, 1, 0.3, 1)), border-color 200ms var(--sf-ease, cubic-bezier(0.16, 1, 0.3, 1)); } .ds-pill:hover { background: #f3f3f1; border-color: #1a1a1a; } .ds-pill:focus-visible { outline: 2px solid #1a1a1a; outline-offset: 3px; } .ds-search { display: flex; align-items: center; width: 236px; border: 1px solid rgba(26,26,26,0.16); border-radius: 999px; transition: background-color 200ms var(--sf-ease, cubic-bezier(0.16, 1, 0.3, 1)); } .ds-search:focus-within { background: #f3f3f1; } .ds-search input { flex: 1; min-width: 0; height: 40px; padding: 0 4px 0 16px; border: 0; background: transparent; font: inherit; font-size: 13px; color: inherit; } .ds-search input:focus { outline: none; } .ds-search input::placeholder { color: #5f5f5b; } .ds-search button { width: 42px; height: 40px; border: 0; background: transparent; color: inherit; display: grid; place-items: center; cursor: pointer; }"
+    },
+    {
+      "name": "Category Navigation",
+      "kind": "nav",
+      "description": "Full-width category menu; the seasonal category carries a thick accent underline.",
+      "html": "<nav class=\"ds-nav\" aria-label=\"카테고리\"><ul><li><a href=\"#\">전체상품</a></li><li class=\"is-season\"><a href=\"#\">크리스마스</a></li><li><a href=\"#\">캠핑</a></li><li><a href=\"#\">피크닉</a></li><li><a href=\"#\">인테리어</a></li></ul></nav>",
+      "css": ".ds-nav ul { font-family: var(--sf-font, \"Noto Sans KR\", system-ui, sans-serif); display: flex; justify-content: space-between; gap: 0 20px; margin: 0; padding: 0; list-style: none; } .ds-nav a { display: block; padding: 10px 0; font-size: 15px; font-weight: 500; color: #1a1a1a; text-decoration: none; } .ds-nav a:hover { text-decoration: underline; text-decoration-thickness: 2px; } .ds-nav a:focus-visible { outline: 2px solid #1a1a1a; outline-offset: 3px; } .ds-nav .is-season a { font-weight: 700; text-decoration: underline; text-decoration-color: var(--sf-accent, #ffd23f); text-decoration-thickness: 3px; text-underline-offset: 6px; }"
+    },
+    {
+      "name": "Product Card",
+      "kind": "card",
+      "refersTo": "product-image",
+      "description": "Square photo on tile, floating cart button, two-line name, struck price, sale rate and 900-weight price.",
+      "html": "<article class=\"ds-card\"><div class=\"ds-card__img\"><button class=\"ds-cart\" type=\"button\" aria-label=\"장바구니 담기\"><svg width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 8h14l-1.2 11H6.2z\"/><path d=\"M9 8V6a3 3 0 0 1 6 0v2\"/></svg></button></div><p class=\"ds-card__brand\">SCENT FARM</p><a class=\"ds-card__name\" href=\"#\">감성 캠핑 랜턴 우드 핸들 LED 무드등</a><p class=\"ds-card__orig\">39,000원</p><p class=\"ds-card__row\"><span class=\"ds-card__rate\">23%</span><span class=\"ds-card__now\">29,900원</span></p></article>",
+      "css": ".ds-card { font-family: var(--sf-font, \"Noto Sans KR\", system-ui, sans-serif); width: 240px; display: flex; flex-direction: column; gap: 4px; color: #1a1a1a; } .ds-card p { margin: 0; } .ds-card__img { position: relative; aspect-ratio: 1 / 1; margin-bottom: 12px; border-radius: 12px; background: #ecebe7; } .ds-cart { position: absolute; right: 10px; bottom: 10px; width: 42px; height: 42px; border-radius: 999px; border: 0; background: rgba(255,255,255,0.94); color: #1a1a1a; box-shadow: 0 4px 14px rgba(0,0,0,0.14); display: grid; place-items: center; cursor: pointer; transition: transform 260ms var(--sf-ease, cubic-bezier(0.16, 1, 0.3, 1)), background-color 200ms var(--sf-ease, cubic-bezier(0.16, 1, 0.3, 1)); } .ds-cart:hover { background: var(--sf-accent, #ffd23f); color: var(--sf-on-accent, #1a1a1a); } .ds-cart:focus-visible { outline: 2px solid #1a1a1a; outline-offset: 3px; } .ds-cart:active { transform: scale(0.94); } .ds-card__brand { font-size: 13px; font-weight: 700; } .ds-card__name { font-size: 14px; line-height: 1.45; min-height: 41px; color: inherit; text-decoration: none; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; } .ds-card__name:hover { text-decoration: underline; } .ds-card__orig { font-size: 12px; color: #6b6b67; text-decoration: line-through; } .ds-card__row { display: flex; align-items: baseline; gap: 6px; } .ds-card__rate { font-size: 16px; font-weight: 700; color: var(--sf-sale, #a15c00); font-variant-numeric: tabular-nums; } .ds-card__now { font-size: 18px; font-weight: 900; letter-spacing: -0.01em; font-variant-numeric: tabular-nums; }"
+    },
+    {
+      "name": "Section Head",
+      "kind": "custom",
+      "description": "Centred Latin-caps title at 900 with an optional Korean subtitle and a right-aligned more link.",
+      "html": "<div class=\"ds-head\"><h2>BEST ITEM</h2><p>지금 가장 많이 찾는 상품</p><a href=\"#\">더보기 <svg width=\"14\" height=\"14\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" aria-hidden=\"true\"><path d=\"M9 5l7 7-7 7\"/></svg></a></div>",
+      "css": ".ds-head { font-family: var(--sf-font, \"Noto Sans KR\", system-ui, sans-serif); position: relative; text-align: center; color: #1a1a1a; } .ds-head h2 { margin: 0; font-size: 32px; font-weight: 900; letter-spacing: 0.02em; line-height: 1.2; } .ds-head p { margin: 8px 0 0; font-size: 15px; color: #5f5f5b; } .ds-head a { position: absolute; right: 0; bottom: 4px; display: inline-flex; align-items: center; gap: 4px; font-size: 14px; font-weight: 500; color: #5f5f5b; text-decoration: none; } .ds-head a:hover { color: #1a1a1a; text-decoration: underline; }"
+    },
+    {
+      "name": "Benefit Ticket",
+      "kind": "custom",
+      "refersTo": "ticket",
+      "description": "White coupon with a dashed perforation and an action stub, on the accent band.",
+      "html": "<div class=\"ds-perks\"><div class=\"ds-ticket\"><div class=\"ds-ticket__body\"><p class=\"ds-ticket__brand\">센트팜</p><p class=\"ds-ticket__big\">1,000P</p><p class=\"ds-ticket__desc\">회원가입 적립금</p></div><a class=\"ds-ticket__go\" href=\"#\"><i aria-hidden=\"true\"><svg width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"10\" cy=\"8\" r=\"4\"/><path d=\"M3 20c.8-3.5 3.6-5.5 7-5.5M18 14v6M15 17h6\"/></svg></i>가입하기</a></div></div>",
+      "css": ".ds-perks { font-family: var(--sf-font, \"Noto Sans KR\", system-ui, sans-serif); padding: 32px; background: var(--sf-accent, #ffd23f); } .ds-ticket { display: flex; max-width: 440px; min-height: 132px; background: #fff; color: #1a1a1a; border-radius: 8px; overflow: hidden; } .ds-ticket p { margin: 0; } .ds-ticket__body { flex: 1; padding: 24px 22px; } .ds-ticket__brand { font-size: 14px; font-weight: 700; color: var(--sf-sale, #a15c00); } .ds-ticket__big { margin: 4px 0 !important; font-size: 32px; font-weight: 900; letter-spacing: -0.02em; line-height: 1.2; } .ds-ticket__desc { font-size: 13px; color: #5f5f5b; } .ds-ticket__go { width: 92px; flex: none; border-left: 1.5px dashed #c9c9c5; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 8px; font-size: 13px; font-weight: 700; color: inherit; text-decoration: none; transition: background-color 200ms var(--sf-ease, cubic-bezier(0.16, 1, 0.3, 1)); } .ds-ticket__go:hover { background: #f3f3f1; } .ds-ticket__go:focus-visible { outline: 2px solid #1a1a1a; outline-offset: -4px; } .ds-ticket__go i { width: 40px; height: 40px; border-radius: 999px; background: #1a1a1a; color: #fff; display: grid; place-items: center; }"
+    },
+    {
+      "name": "Count Badge and Member Mark",
+      "kind": "chip",
+      "refersTo": "count-badge",
+      "description": "Accent pill for the cart count; inline accent fill behind the benefit phrase.",
+      "html": "<p class=\"ds-chips\"><a href=\"#\">장바구니<span class=\"ds-count\">3</span></a> &nbsp; 센트팜 회원 가입하고 <span class=\"ds-mark\">적립금 1,000P</span> 받아가세요</p>",
+      "css": ".ds-chips { font-family: var(--sf-font, \"Noto Sans KR\", system-ui, sans-serif); font-size: 16px; font-weight: 700; color: #1a1a1a; } .ds-chips a { color: inherit; text-decoration: none; font-size: 12px; font-weight: 400; } .ds-count { display: inline-grid; place-items: center; min-width: 18px; height: 18px; padding: 0 5px; margin-left: 3px; border-radius: 999px; background: var(--sf-accent, #ffd23f); color: var(--sf-on-accent, #1a1a1a); font-size: 11px; font-weight: 700; font-variant-numeric: tabular-nums; } .ds-mark { padding: 0 5px; background: var(--sf-accent, #ffd23f); color: var(--sf-on-accent, #1a1a1a); }"
+    },
+    {
+      "name": "Toast",
+      "kind": "custom",
+      "refersTo": "toast",
+      "description": "Ink pill confirming an add-to-cart.",
+      "html": "<div class=\"ds-toast\" role=\"status\">장바구니에 담았어요</div>",
+      "css": ".ds-toast { font-family: var(--sf-font, \"Noto Sans KR\", system-ui, sans-serif); display: inline-block; padding: 12px 20px; border-radius: 999px; background: #1a1a1a; color: #fff; font-size: 14px; font-weight: 500; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Brand Store Shelf",
+    "overview": "**Creative North Star: \"The Brand Store Shelf\"**\n\nA Naver-brand-store-style storefront: the brand moves in a full-bleed video banner, the store's own header is laid over that banner, and then the page turns into shelves of real products with real prices. The world is white paper, near-black ink and warm grey bands, with exactly one signature colour carrying the logo, the slogan band, highlights and the cart count. Mood comes from the owner's video and product photos, not from decoration; everything the system draws itself is flat, square-photo, pill-control and heavy-caps.\n\nThe system is seasonal by construction. One body class (`sf-season-xmas`) swaps the signature yellow for a Christmas red, brings in pine green for the benefit band, badges and marks, turns the logo white over the banner, and starts falling snow. Every seasonal surface reads its colour from the same small set of custom properties, so a season is a token swap, never a second stylesheet.\n\nDensity is retail: four product columns on desktop (five in the ALL PRODUCT grid, three large in MD PICK), two on mobile, product names at a readable 14px, prices at 18px/900. The header is a white bar on sub pages and goes transparent over the banner on the home page.",
+    "keyCharacteristics": [
+      "One signature accent, used as a fill under ink, never as body text on white.",
+      "Seasons are a token swap on `<body>`: yellow by default; red, pine and snow at Christmas.",
+      "Section titles are Latin caps at weight 900 (BEST ITEM, CAMPING, MD PICK).",
+      "Square product photos with 12px corners on a warm tile, the cart button floating on the photo.",
+      "Every control the shopper handles is a pill or a gently rounded box with a 1px to 1.5px outline.",
+      "Depth only on things that float over content: the sticky bar, the cart button, the floating buttons."
+    ],
+    "rules": [
+      {
+        "name": "The One Accent Rule",
+        "body": "A season has one accent. Every accent use reads `--sf-accent` (and its `--sf-on-accent` partner); never hardcode the yellow or the red into a component.",
+        "section": "colors"
+      },
+      {
+        "name": "The Yellow Is a Ground Rule",
+        "body": "Signal Yellow is a fill under ink text or a colour on the dark banner. On white it never carries text; discount and notice text use Sale Amber instead.",
+        "section": "colors"
+      },
+      {
+        "name": "The Season Is a Class Rule",
+        "body": "Christmas is `sf-season-xmas` on `<body>`, which swaps accent, on-accent, logo, sale, badge, hero ground and adds pine. New seasonal surfaces add properties to that block; they do not fork components.",
+        "section": "colors"
+      },
+      {
+        "name": "The Weight Carries It Rule",
+        "body": "Hierarchy comes from weight (400 / 500 / 700 / 900), not from a second family or from colour. A new heading level is a new weight or size in Noto Sans KR.",
+        "section": "typography"
+      },
+      {
+        "name": "The Numbers Line Up Rule",
+        "body": "Prices, counts and phone numbers use tabular figures.",
+        "section": "typography"
+      },
+      {
+        "name": "The Only Floaters Cast Shadows Rule",
+        "body": "A shadow means \"this sits above the page and moves with you or over a photo\". Cards, bands and tickets stay flat.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "**Do** read every seasonal colour from `--sf-accent`, `--sf-on-accent`, `--sf-logo`, `--sf-sale`, `--sf-badge-bg`/`--sf-badge-fg` and `--sf-pine`, so `sf-season-xmas` restyles it for free.",
+      "**Do** put ink on Signal Yellow and white on Christmas Red and Pine.",
+      "**Do** keep product photos square at 12px corners on the tile ground, with names readable at 14px and prices at 900 weight.",
+      "**Do** title home sections in Latin caps at 900; add a Korean subtitle only when it says something the title does not.",
+      "**Do** make shopper controls pills with a 1px outline, and section actions 6px outlined buttons.",
+      "**Do** colour the logo by changing the mask's background, never by swapping image files.",
+      "**Do** ease with `cubic-bezier(0.16, 1, 0.3, 1)`: 200ms for colour, 260 to 420ms for movement, 700 to 900ms for photos and slides; turn transitions and snow off under reduced motion."
+    ],
+    "donts": [
+      "**Don't** set Signal Yellow text on white; use Sale Amber for discount and notice text.",
+      "**Don't** add a second accent alongside the season's accent; Pine exists only inside the Christmas season.",
+      "**Don't** shadow cards, bands or tickets; shadows belong to the sticky bar, the cart button and the floating buttons.",
+      "**Don't** hardcode products, prices or footer business details; they come from Cafe24 modules and shop-info variables.",
+      "**Don't** introduce a second typeface; hierarchy is weight within Noto Sans KR."
+    ]
+  }
+}

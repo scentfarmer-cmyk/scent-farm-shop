@@ -51,8 +51,9 @@
 .sf-page a:hover { text-underline-offset: 3px; }
 .sf-page img { display: block; max-width: 100%; }
 .sf-page button { font: inherit; color: inherit; }
-.sf-page :focus-visible { outline: 2px solid var(--sf-accent); outline-offset: 3px; border-radius: 4px; }
-.sf-season-xmas.sf-page :focus-visible { outline-color: var(--sf-pine); }
+.sf-page :focus-visible { outline: 2px solid var(--sf-ink); outline-offset: 3px; border-radius: 4px; }
+.sf-home .sf-header :focus-visible, .sf-hero :focus-visible { outline-color: #fff; }
+.sf-brand :focus-visible, .sf-perks :focus-visible { outline-color: currentColor; }
 .sf-sr { position: absolute !important; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 .sf-wrap { max-width: var(--sf-max); margin: 0 auto; padding: 0 var(--sf-gutter); }
 
