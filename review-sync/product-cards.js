@@ -10,12 +10,13 @@ function make(parent,tag,cls,text){
 function paint(card){
  const id=card.id.slice('anchorBoxId_'.length);
  if(!/^\d+$/.test(id))return;
- const home=card.classList.contains('sf-card'), wrap=home?card:card.querySelector('.description');
+ const home=card.classList.contains('sf-card'), ranked=card.classList.contains('sf-ranked-card');
+ const wrap=home?card:card.querySelector(ranked?'.sf-ranked-description':'.description');
  if(!wrap)return;
- const name=wrap.querySelector(home?'.sf-card__name':'.name a');
+ const name=wrap.querySelector(home?'.sf-card__name':ranked?'.sf-ranked-name':'.name a');
  if(!name||!name.href||name.origin!==location.origin)return;
  const v={},marks=[];
- for(const li of wrap.querySelectorAll(home?'.sf-card__spec li':'.spec li')){
+ for(const li of wrap.querySelectorAll(home?'.sf-card__spec li':ranked?'.sf-ranked-spec li':'.spec li')){
   const key=(li.querySelector('strong')?.textContent||'').replace(/[\s:]/g,'');
   const kind=/^(소비자가|정상가|정가|RetailPrice|ListPrice)$/i.test(key)?'orig':
    /^(판매가|Price|SellingPrice)$/i.test(key)?'base':
@@ -52,8 +53,12 @@ function paint(card){
  make(link,'span','sfc-icon').setAttribute('aria-hidden','true');
  make(link,'span','',tr('리뷰 ','Reviews ')+fmt(count)+tr('개',''));
  link.setAttribute('aria-label',name.textContent.trim()+' '+link.textContent);
- if(old)old.replaceWith(box);else (home?name:wrap.querySelector('.name')).after(box);
- marks.forEach(li=>li.classList.add('sfc-source'));card.classList.add('sfc-ready');
+ if(old)old.replaceWith(box);else (home||ranked?name:wrap.querySelector('.name')).after(box);
+ marks.forEach(li=>{
+  li.classList.add('sfc-source');
+  if(ranked)li.style.setProperty('display','none','important');
+ });
+ card.classList.add('sfc-ready');
 }
 function install(){
  const sel='li[id^="anchorBoxId_"]',queue=new Set();let frame;
