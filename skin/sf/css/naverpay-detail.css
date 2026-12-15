@@ -1,0 +1,41 @@
+/* SCENTFARM_NPAY_BEGIN */
+.infoArea .xans-product-action #NaverChk_Button {
+  width:100% !important; max-width:100% !important; height:auto !important;
+  float:none !important; clear:both; margin:16px 0 0 !important;
+  padding:0 !important; box-sizing:border-box; container:sf-npay / inline-size;
+}
+.infoArea .xans-product-action #NaverChk_Button:empty {margin:0 !important}
+.infoArea #NaverChk_Button .npay_storebtn_bx,
+.infoArea #NaverChk_Button #NPAY_BUTTON_BOX_ID,
+.infoArea #NaverChk_Button .npay_button_box {
+  width:100% !important; max-width:100% !important; min-width:0 !important;
+  height:auto !important; padding-inline:0 !important; box-sizing:border-box !important;
+}
+.infoArea #NaverChk_Button .npay_storebtn_bx {vertical-align:top !important}
+.infoArea #NaverChk_Button .npay_storebtn_bx .npay_button {
+  zoom:1.3 !important; width:auto !important; height:auto !important;
+}
+.infoArea #NaverChk_Button .npay_storebtn_bx .npay_btn_list {
+  width:100% !important; table-layout:fixed !important;
+}
+.infoArea #NaverChk_Button .npay_storebtn_bx .npay_btn_item:not(.btn_width),
+.infoArea #NaverChk_Button .npay_storebtn_bx .npay_btn_pay {
+  width:auto !important;
+}
+.infoArea #NaverChk_Button .npay_storebtn_bx .npay_btn_link {border-radius:4px !important}
+.infoArea #NaverChk_Button .npay_storebtn_bx .npay_event {width:auto !important}
+.infoArea #NaverChk_Button .npay_type_MA_1 .npay_button {zoom:1.23 !important}
+@container sf-npay (min-width:380px) {
+  .infoArea #NaverChk_Button .npay_type_C_1_2 .npay_button {zoom:1.4 !important}
+}
+@container sf-npay (min-width:415px) {
+  .infoArea #NaverChk_Button .npay_type_C_1_2 .npay_button {zoom:1.5 !important}
+  .infoArea #NaverChk_Button .npay_type_MA_1 .npay_button {zoom:1.33 !important}
+}
+@container sf-npay (max-width:343px) {
+  .infoArea #NaverChk_Button .npay_storebtn_bx .npay_button {zoom:1.15 !important}
+}
+@container sf-npay (max-width:307px) {
+  .infoArea #NaverChk_Button .npay_storebtn_bx .npay_button {zoom:1 !important}
+}
+/* SCENTFARM_NPAY_END */
