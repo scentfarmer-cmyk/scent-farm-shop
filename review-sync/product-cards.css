@@ -1,0 +1,13 @@
+.sfc-ready.sf-card > .sf-price, .sfc-ready .description ul.spec li.sfc-source, .sfc-ready .sf-card__spec li.sfc-source{display:none!important}
+.sfc-ready .sfc-offer{display:flex;flex-direction:column;align-items:flex-start;gap:3px;margin-top:8px;color:#202722;font-family:inherit;text-align:left;letter-spacing:-.02em;line-height:1.38;position:relative;z-index:2;max-width:100%;font-variant-numeric:tabular-nums}
+.sfc-ready .sfc-normal,.sfc-ready .sfc-deal{display:flex;align-items:baseline;gap:6px;flex-wrap:wrap}
+.sfc-ready .sfc-normal{color:#737972;font-size:12px;font-weight:400}
+.sfc-ready .sfc-normal del{text-decoration:line-through}
+.sfc-ready .sfc-label{font-size:12px;font-weight:500;color:#515b54}
+.sfc-ready .sfc-deal strong,.sfc-ready .sfc-rate{font-size:17px;line-height:1.35;font-weight:700;white-space:nowrap}
+.sfc-ready .sfc-rate{color:#bb432b}
+.sfc-ready a.sfc-reviews{display:inline-flex;align-items:center;gap:6px;font-size:13px;line-height:24px;color:#486250;font-weight:500;position:relative;text-decoration:none;white-space:nowrap}
+.sfc-ready .sfc-reviews:hover,.sfc-ready .sfc-reviews:focus-visible{text-decoration:underline}
+.sfc-ready .sfc-icon{display:inline-block;position:relative;width:13px;height:10px;border:1.4px solid currentColor;border-radius:4px;box-sizing:border-box;margin-bottom:1px}
+.sfc-ready .sfc-icon:after{content:"";position:absolute;bottom:-3px;left:2px;width:3px;height:3px;border-left:1.4px solid currentColor;transform:skew(-30deg)}
+@media(max-width:600px){.sfc-ready .sfc-offer{gap:2px;margin-top:5px}.sfc-ready .sfc-normal,.sfc-ready .sfc-deal{gap:4px}.sfc-ready .sfc-deal strong,.sfc-ready .sfc-rate{font-size:14px}.sfc-ready .sfc-label,.sfc-ready .sfc-normal{font-size:11px}.sfc-ready a.sfc-reviews{font-size:12px}}
